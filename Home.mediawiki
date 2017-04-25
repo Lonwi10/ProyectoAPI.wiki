@@ -10,10 +10,10 @@ Crides:
 * /api/year : llista dels anys en el que hi ha sortit cada campio
 == API en producció ==
 Podeu provar aquesta API en producció a
-    http://infinity-world.tk
+    http://lonwi-world.tk
 
 Per exemple:
-    curl http://infinity-world.tk/api/posicion
+    curl http://lonwi-world.tk/api/posicion
 
 == /api/posicion ==
 {| class="wikitable"
@@ -119,3 +119,46 @@ Per exemple, per buscar els noms de tots els campions :
  $ curl localhost:8000/api/champ
  [{"variable":"Aatrox","total":1},{"variable":"Ahri","total":1},{"variable":"Akali","total":1},{"variable":"Alistar","total":1},{"variable":"Amumu","total":1},{"variable":"Anivia","total":1},{"variable":"Annie","total":1},{"variable":"Ashe","total":1},{"variable":"Aurelion Sol","total":1},{"variable":"Azir","total":1},{"variable":"Bard","total":1},{"variable":"Blitzcrank","total":1},{"variable":"Brand","total":1},{"variable":"Braum","total":1},{"variable":"Caitlyn","total":1},{"variable":"Camille","total":1},{"variable":"Cassiopeia","total":1},{"variable":"Cho\u2019gath","total":1},{"variable":"Corki","total":1},{"variable":"Darius","total":1},{"variable":"Diana","total":1},{"variable":"DR.mundo","total":1},{"variable":"Draven","total":1},{"variable":"Ekko","total":1},{"variable":"Elise","total":1},{"variable":"Evelynn","total":1},{"variable":"Ezreal","total":1},{"variable":"Fiddlestick","total":1},{"variable":"Fiora","total":1},{"variable":"Fizz","total":1},{"variable":"Galio","total":1},{"variable":"Gangplank","total":1},{"variable":"Garen","total":1},{"variable":"Gnar","total":1},{"variable":"Gragas","total":1},{"variable":"Graves","total":1},{"variable":"Hecarim","total":1},{"variable":"Heimerdinger","total":1},{"variable":"Illaoi","total":1},{"variable":"Irelia","total":1},{"variable":"Ivern","total":1},{"variable":"Janna","total":1},{"variable":"Jarvan IV","total":1},{"variable":"Jax","total":1},{"variable":"Jayce","total":1},{"variable":"Jhin","total":1},{"variable":"Jinx","total":1},{"variable":"Kalista","total":1},{"variable":"Karma","total":1},{"variable":"Karthus","total":1},{"variable":"Kassadin","total":1},{"variable":"Katarina","total":1},{"variable":"Kayle","total":1},{"variable":"Kennen","total":1},{"variable":"Kha'zix","total":1},{"variable":"Kindred","total":1},{"variable":"Kled","total":1},{"variable":"Kog\u2019Maw","total":1},{"variable":"Le Blanc","total":1},{"variable":"Lee Sin","total":1},{"variable":"Leona","total":1},{"variable":"Lissandra","total":1},{"variable":"Lucian","total":1},{"variable":"Lulu","total":1},{"variable":"Lux","total":1},{"variable":"Malphite","total":1},{"variable":"Malzahar","total":1},{"variable":"Maokai","total":1},{"variable":"Master Yi","total":1},{"variable":"Miss Fortune","total":1},{"variable":"Mordekaiser","total":1},{"variable":"Morgana","total":1},{"variable":"Nami","total":1},{"variable":"Nasus","total":1},{"variable":"Nautilus","total":1},{"variable":"Nidalee","total":1},{"variable":"Nocturne","total":1},{"variable":"Nunu","total":1},{"variable":"Olaf","total":1},{"variable":"Orianna","total":1},{"variable":"Pantheon","total":1},{"variable":"Poppy","total":1},{"variable":"Quinn","total":1},{"variable":"Rammus","total":1},{"variable":"Rek'sai","total":1},{"variable":"Renekton","total":1},{"variable":"Rengar","total":1},{"variable":"Riven","total":1},{"variable":"Rumble","total":1},{"variable":"Ryze","total":1},{"variable":"Sejuani","total":1},{"variable":"Shaco","total":1},{"variable":"Shen","total":1},{"variable":"Shyvana","total":1},{"variable":"Singed","total":1},{"variable":"Sivir","total":1},{"variable":"Skarner","total":1},{"variable":"Sona","total":1},{"variable":"Soraka","total":1},{"variable":"Swain","total":1},{"variable":"Syndra","total":1},{"variable":"Tahm Kench","total":1},{"variable":"Taliyah","total":1},{"variable":"Talon","total":1},{"variable":"Taric","total":1},{"variable":"Teemo","total":1},{"variable":"Thresh","total":1},{"variable":"Tristana","total":1},{"variable":"Trundle","total":1},{"variable":"Tryndamere","total":1},{"variable":"Twisted Fate","total":1},{"variable":"Twitch","total":1},{"variable":"Udyr","total":1},{"variable":"Urgot","total":1},{"variable":"Varus","total":1},{"variable":"Vayne","total":1},{"variable":"Veigar","total":1},{"variable":"Vel'koz","total":1},{"variable":"Vi","total":1},{"variable":"Viktor","total":1},{"variable":"Vladimir","total":1},{"variable":"Volibear","total":1},{"variable":"Warwick","total":1},{"variable":"Wukong","total":1},{"variable":"Xerath","total":1},{"variable":"Xin Zhao","total":1},{"variable":"Yasuo","total":1},{"variable":"Yorick","total":1},{"variable":"Zac","total":1},{"variable":"Zed","total":1},{"variable":"Ziggs","total":1},{"variable":"Zilean","total":1},{"variable":"Zyra","total":1}]
 
+== /api/region ==
+|-
+!colspan="3"|GET /api/region
+|-
+!Param
+!Values
+!Description
+|-
+|
+| Array JSON [ ]
+| Registres de dades:<br>
+{<br>
+"variable": string,<br>
+"total": int,<br>
+}
+|}
+
+Per exemple, per buscar les dades de totes les regions :
+ $ curl localhost:8000/api/region
+ [{"variable":"Aguas Estancadas","total":8},{"variable":"Bandle","total":8},{"variable":"Demacia","total":12},{"variable":"Freljord","total":13},{"variable":"Independiente","total":16},{"variable":"Islas de las sombras","total":8},{"variable":"Jonia","total":16},{"variable":"Monte Targon","total":3},{"variable":"Noxus","total":13},{"variable":"Piltover","total":11},{"variable":"Shurima","total":8},{"variable":"Vacio","total":8},{"variable":"Zaun","total":9}]
+<br>
+
+== /api/champ ==
+|-
+!colspan="3"|GET /api/champ
+|-
+!Param
+!Values
+!Description
+|-
+|
+| Array JSON [ ]
+| Registres de dades:<br>
+{<br>
+"variable": string,<br>
+"total": int,<br>
+}
+|}
+
+Per exemple, per buscar les dades de totes les regions :
+ $ curl localhost:8000/api/region
+ [{"variable":"Aguas Estancadas","total":8},{"variable":"Bandle","total":8},{"variable":"Demacia","total":12},{"variable":"Freljord","total":13},{"variable":"Independiente","total":16},{"variable":"Islas de las sombras","total":8},{"variable":"Jonia","total":16},{"variable":"Monte Targon","total":3},{"variable":"Noxus","total":13},{"variable":"Piltover","total":11},{"variable":"Shurima","total":8},{"variable":"Vacio","total":8},{"variable":"Zaun","total":9}]
+<br>
