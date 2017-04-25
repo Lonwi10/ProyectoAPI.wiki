@@ -34,7 +34,7 @@ Aquesta response retorna les dades en format '''JSON''', però podria tenir altr
 {| class="wikitable"
 !colspan="3"|Response : JSON
 |-
-!colspan="3"|GET /api/barris
+!colspan="3"|GET /api/region
 |-
 !Param
 !Values
