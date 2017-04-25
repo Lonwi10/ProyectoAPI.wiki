@@ -109,7 +109,7 @@ Aquesta ens permet accedir a les dades per barris però en un format JSON difere
 |-
 | cadena_de_cerca
 | string
-| Cadena de caràcters per la que buscar en els noms dels barris.
+| Cadena de caràcters per la que buscar en els noms dels champions.
 {<br>
 "variable": string,<br>
 "total": int,<br>
