@@ -34,7 +34,7 @@ Aquesta response retorna les dades en format '''JSON''', però podria tenir altr
 {| class="wikitable"
 !colspan="3"|Response : JSON
 |-
-!colspan="3"|GET /api/region
+!colspan="3"|GET /api/posicion
 |-
 !Param
 !Values
@@ -44,8 +44,8 @@ Aquesta response retorna les dades en format '''JSON''', però podria tenir altr
 | Array JSON [ ]
 | Registres de dades:<br>
 {<br>
-"barri": string,<br>
-"districte": int,<br>
+"variable": string,<br>
+"total": int,<br>
 }
 |}
 
