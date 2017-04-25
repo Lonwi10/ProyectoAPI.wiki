@@ -65,7 +65,7 @@ Podem fer cerca de les region per cadena (en el nom del barri):
 !Description
 |-
 | cadena_de_cerca
-| string
+| Array JSON [ ]
 | Cadena de caràcters per la que buscar en els noms de les regions.
 |}
 
