@@ -73,7 +73,7 @@ Aquesta response retorna les dades en format '''JSON''', però podria tenir altr
 {| class="wikitable"
 !colspan="3"|Response : JSON
 |-
-!colspan="3"|GET /api/year/{cadena_de_cerca}
+!colspan="3"|GET /api/year
 |-
 !Param
 !Values
