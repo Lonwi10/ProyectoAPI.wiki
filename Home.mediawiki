@@ -134,6 +134,8 @@ Per exemple, per buscar els noms de tots els campions :
 | no hi ha paràmetres
 |}
 
+{| class="wikitable"
+!colspan="3"|Request
 |-
 !colspan="3"|GET /api/year
 |-
@@ -170,6 +172,8 @@ Per exemple, per buscar les dades de totes les regions :
 | no hi ha paràmetres
 |}
 
+{| class="wikitable"
+!colspan="3"|Request
 |-
 !colspan="3"|GET /api/precio
 |-
