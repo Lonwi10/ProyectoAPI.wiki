@@ -66,7 +66,7 @@ Podem fer cerca de les region per cadena (en el nom del barri):
 |-
 | 
 | 
-| 
+| no hi ha parametres
 |}
 
 Aquesta response retorna les dades en format '''JSON''', però podria tenir altres formats (XML, plain text):
