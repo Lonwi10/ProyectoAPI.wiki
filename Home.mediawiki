@@ -58,7 +58,7 @@ Podem fer cerca de les region per cadena (en el nom del barri):
 {| class="wikitable"
 !colspan="3"|Request
 |-
-!colspan="3"|GET /api/region/{cadena_de_cerca}
+!colspan="3"|GET /api/region
 |-
 !Param
 !Values
